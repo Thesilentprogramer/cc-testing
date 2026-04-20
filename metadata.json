@@ -1,0 +1,6 @@
+{
+  "name": "DataAgent AI",
+  "description": "An AI-powered data analyst application that ingests CSV datasets, analyzes them using Python and Node.js, and generates insights and charts leveraging Google Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
